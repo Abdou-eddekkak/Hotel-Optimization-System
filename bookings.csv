@@ -1,0 +1,6 @@
+booking_id,check_in,check_out,room_type,price
+1,2025-06-01,2025-06-05,standard,80
+2,2025-06-02,2025-06-06,standard,80
+3,2025-06-01,2025-06-03,deluxe,120
+4,2025-06-03,2025-06-07,standard,80
+5,2025-06-01,2025-06-04,deluxe,120
